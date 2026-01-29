@@ -1,0 +1,43 @@
+body{
+	background:#0c0d0c;
+	margin:0px;}
+#sidepanel{
+	position:absolute;
+	width:500px;
+	margin-left:-500px;
+        background:#1f1e1d;
+	display:flex;
+	flex-direction:column;
+	justify-content:left;
+	padding:0px;
+	height:100%;
+	box-shadow:5px 0px 15px;
+	font-size:25px;
+            }
+#heading{
+	color:gold;
+	display:flex;
+	flex-direction:row;
+        width:100%;
+	border:2px solid;
+	align-items:center;
+	justify-content:center;
+	}
+#sidepanel a{
+	padding:10px;
+	padding-bottom:5px;
+	text-decoration:none;
+	display:block;
+	color:white;
+        border-radius:10px;
+        transition:background 0.3s ease;}
+#sidepanel a:focus{background:#0c0d0c};
+#heading h1{color:gold;}
+.fa-bell{
+	text-decoration:none;
+	transform:translateX(280px);
+	font-size:32px;
+        color:gold;}
+#heading #side-button{transform:translateX(-280px);
+	color:black;background:gold;
+	border:0px;font-size:40px;}
