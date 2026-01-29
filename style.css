@@ -22,10 +22,9 @@ body{
 	background-color:transparent;
 	text-align:center;
 	color:#D2AF55;}
-#main{
- 	transform:translateY(130px);}
-#form input::placeholder{color:#D2AF55;}
-#form button{
+#main{transform:translateY(160px);}
+#form input::placeholder{color:#D2AF55;transition:color 0.2s ease;}
+#button{
 	color:#D2AF55;
 	width:200px;
   	height:50px;
@@ -33,5 +32,10 @@ body{
 	background-color:transparent;
 	font-size:35px;
 	margin:16px;}
-#form h1{
-	color:#D2AF55;}
+#form p{color:#0AA0DC;font-size:20px;transform:translateY(10px);}
+#signup{color:#0AA0DC;background-color:transparent;
+	border-width:0px;
+	font-size:20px;
+	font-weight:bold;}
+
+#form input:focus::placeholder{color:transparent;}
