@@ -6,17 +6,21 @@
       <script src="https://kit.fontawesome.com/9e0e242ace.js" crossorigin="anonymous"></script>
 </head>
 <body>
-<script>let x=document.getElementById("sidepanel");
- function slide(){x.style.marginLeft="0px";}
-</script>
 <div id="sidepanel">
-     <a href="home.html"><i class="fa-solid fa-house"></i> Home</a>
-     <a href="yoursports.html"><i class="fa-solid fa-trophy"></i> Your Sports</a>
-     <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
-     <a href="about.html"> <i class="fa-solid fa-circle-info"></i> About</a>
+     <button id="xmark" type="button" onclick="remove()">×</button>
+     <a href="home.html"><i class="fa-solid fa-house"></i>    Home</a>
+     <a href="yoursports.html"><i class="fa-solid fa-trophy"></i>    Your Sports</a>
+     <a href="settings.html"><i class="fa-solid fa-gear"></i>    Settings</a>
+     <a href="about.html"> <i class="fa-solid fa-circle-info"></i>    About</a>
 </div>
 <div id="heading">
 <button id="side-button"type="button" onclick="slide()"><i class="fa-solid fa-bars"></i></button>
 <h1>Union Games</h1>
 <a id="noti" href="notification.html"><i class="fa-regular fa-bell"></i></a>
-</div></body></html>
+</div>
+<script>
+	let x=document.getElementById("sidepanel");
+	let y=document.getElementById("side-button");
+	function slide(){x.style.marginLeft ="0px";y.style.opacity="0%";}
+	function remove(){x.style.marginLeft="-500px";y.style.opacity="100%";}
+</script></body></html>

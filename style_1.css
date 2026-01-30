@@ -1,11 +1,11 @@
 body{
-	background:#0c0d0c;
+	background:#080808;
 	margin:0px;}
 #sidepanel{
 	position:absolute;
 	width:500px;
 	margin-left:-500px;
-        background:#1f1e1d;
+        background:black;
 	display:flex;
 	flex-direction:column;
 	justify-content:left;
@@ -25,13 +25,14 @@ body{
 	}
 #sidepanel a{
 	padding:10px;
-	padding-bottom:5px;
 	text-decoration:none;
 	display:block;
 	color:white;
         border-radius:10px;
-        transition:background 0.3s ease;}
-#sidepanel a:focus{background:#0c0d0c};
+        transition:background 0.3s ease;
+	transform:translateY(50px);
+	}
+#sidepanel a:active{background:#0c0d0c};
 #heading h1{color:gold;}
 .fa-bell{
 	text-decoration:none;
@@ -40,4 +41,16 @@ body{
         color:gold;}
 #heading #side-button{transform:translateX(-280px);
 	color:black;background:gold;
-	border:0px;font-size:40px;}
+	border:0px;font-size:40px;
+	opacity:100%;}
+#xmark{
+	color:blue;
+	font-size:35px;
+	background:red;
+	width:40px;
+	height:40px;
+	transform:translate(450px,10px);
+	display:flex;
+	aling-items:center;
+	justify-content:center;
+	padding:0px;}

@@ -1,5 +1,5 @@
 body{
-	margin:0;height:100vh;
+	margin:0;height:94dvh;
 	background:url("A2.jpg");
         background-size:cover;	
 	display:flex; 	
@@ -20,7 +20,7 @@ body{
 	border-radius:50px;
 	font-size:32px;
 	background-color:transparent;
-	text-align:center;
+	text-align:left;
 	color:#D2AF55;}
 #main{transform:translateY(160px);}
 #form input::placeholder{color:#D2AF55;transition:color 0.2s ease;}
@@ -33,9 +33,9 @@ body{
 	font-size:35px;
 	margin:16px;}
 #form p{color:#0AA0DC;font-size:20px;transform:translateY(10px);}
-#signup{color:#0AA0DC;background-color:transparent;
-	border-width:0px;
-	font-size:20px;
-	font-weight:bold;}
-
+#signup{color:#0AA0DC;
+	font-size:30px;
+	font-weight:bold;
+	text-decoration:none;}
 #form input:focus::placeholder{color:transparent;}
+
