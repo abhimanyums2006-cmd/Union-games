@@ -22,8 +22,8 @@ body{
 	background-color:transparent;
 	text-align:left;
 	color:#D2AF55;}
-#main{transform:translateY(160px);}
-#form input::placeholder{color:#D2AF55;transition:color 0.2s ease;}
+#main{transform:translateY(180px);}
+#form input::placeholder{text-align:center;color:#D2AF55;transition:color 0.2s ease;}
 #button{
 	color:#D2AF55;
 	width:200px;
